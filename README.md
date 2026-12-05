@@ -6,6 +6,17 @@ sequencer.
 
 See [WHAT_WORKS.md](WHAT_WORKS.md) for what is working, what is still being tested, and known issues.
 
+## Screenshots
+
+### Synth: four oscillators
+![PsydeNote main view with four oscillators](docs/screenshots/synth.png)
+
+### Arpeggiator and step sequencer
+![PsydeNote arpeggiator and step sequencer](docs/screenshots/arp.png)
+
+### Effects
+![PsydeNote effects chain](docs/screenshots/effects.png)
+
 ## Build
 
 - Plugin: `spike/elementary/plugin` (CMake, JUCE, MSVC). Build notes in `spike/elementary/plugin/BUILD.md`.
